@@ -1,8 +1,8 @@
 {
-  "fingerprint": "4898adb309043f62bd1a864656e4aec539517dc42846b66de15c417ec6af9033",
-  "passwall_luci": "1eb5502b6b90012d23b585f17afce13ea76a25d2",
-  "passwall_packages": "009e8168cbbe1262f6cb65a385a28c9b1d82ae66",
-  "source_commit": "75b92ca04df5c168e4987b69fa43949362726691",
-  "run_url": "https://github.com/JIANCXG/hanwckf/actions/runs/48470361701",
-  "release_tag": "ax3000t-passwall-48470361701-1"
+  "fingerprint": "bd606fd84250a98fe222f5e09076b3aac8074ad5bb63556d3507e0b675eb944a",
+  "passwall_luci": "743a3666d98ea072a5777a4202301511dbdb0d4f",
+  "passwall_packages": "21737c8705fee0f8deaf95acc024fce5038b68cd",
+  "source_commit": "42212eb5ed9c8801daee4ddd4223e6094f030cea",
+  "run_url": "https://github.com/JIANCXG/hanwckf/actions/runs/49088193813",
+  "release_tag": "ax3000t-passwall-49088193813-1"
 }
